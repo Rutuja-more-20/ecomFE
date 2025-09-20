@@ -1,0 +1,32 @@
+<table>
+    <tr>
+        <th>Username</th>
+        <th>email</th>
+        <th>Mobno</th>
+        <th>Password</th>
+        <th>Usertype</th>
+    </tr>
+    <tr *ngFor="let i of users">
+        <td>{{i.username}}</td>
+        <td>{{i.email}}</td>
+        <td>{{i.mobno}}</td>
+        <td>{{i.password}}</td>
+        <td>{{i.usertype}}</td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th>Productname</th>
+        <th>price</th>
+        <th>description</th>
+        <th>stock</th>
+        <th>img_url</th>
+    </tr>
+    <tr *ngFor="let i of products">
+        <td>{{i.pname}}</td>
+        <td>{{i.price}}</td>
+        <td>{{i.description}}</td>
+        <td>{{i.stock}}</td>
+        <td>{{i.img_url}}</td>
+    </tr>
+</table>

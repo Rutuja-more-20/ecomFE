@@ -1,0 +1,55 @@
+.about-container {
+    padding: 40px;
+    background-color: #fefefe;
+    color: #333;
+    text-align: center;
+  }
+  
+  .about-container h1 {
+    font-size: 3rem;
+    color: #0d6efd;
+    margin-bottom: 10px;
+  }
+  
+  .intro-text {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    color: #555;
+  }
+  
+  .about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+  }
+  
+  .about-section.reverse {
+    flex-direction: row-reverse;
+  }
+  
+  .about-section img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+  
+  .about-section div {
+    max-width: 500px;
+    text-align: left;
+  }
+  
+  .about-section h2 {
+    color: #0d6efd;
+    margin-bottom: 10px;
+  }
+  
+  .about-section p {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+  }
+  

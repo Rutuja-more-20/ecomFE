@@ -1,0 +1,15 @@
+<!-- src/app/cart/cart.component.html -->
+
+<h2>Your Cart</h2>
+
+<p *ngIf="cart.length === 0">Your cart is empty.</p>
+
+<div *ngFor="let item of cart; let i = index" class="cart-item">
+  <h4>{{ item.pname }}</h4>
+  <img [src]="item.img_url" width="120" />
+  <p>Price: ₹{{ item.price }}</p>
+  <p>Quantity: {{ item.quantity }}</p>
+  <p>Total: ₹{{ item.total }}</p>
+  <button (click)="removeFromCart(i)">Remove from Cart</button>
+  <hr />
+</div>
